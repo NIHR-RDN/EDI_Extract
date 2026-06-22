@@ -12,7 +12,7 @@ human-readable `.xlsx` files, organised into dated subfolders.
 2. **Parses** each `.ctl` file to extract the `<LocalId>` — used as the output
    filename.
 3. **Resolves** a batch date from the first 8 characters of each filename
-   (`YYYYMMDD`), with optional overrides (see [Configuration](https://claude.ai/chat/8c057cb9-df11-417d-a3ae-8083319c524d#configuration)).
+   (`YYYYMMDD`), with optional overrides
 4. **Deduplicates** — where the same `LocalId` appears in multiple batches
    within the same month, only the latest batch date is kept.
 5. **Converts** each winning `.dat` file to a formatted `.xlsx` workbook
